@@ -10,6 +10,7 @@ import CoreData
 
 @main
 struct sumorcApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     let persistenceController = PersistenceController.shared
 
     var body: some Scene {
